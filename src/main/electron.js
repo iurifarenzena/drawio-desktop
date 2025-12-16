@@ -2465,7 +2465,7 @@ function getPluginFile(plugin)
 	if (!enablePlugins) return null;
 	
 	const prefix = path.join(getAppDataFolder(), '/plugins/');
-	const pluginFile = path.join(prefix, plugin);
+	const pluginFile = path.join(prefix, path.basename(plugin));
 	        	
 	if (pluginFile.startsWith(prefix) && fs.existsSync(pluginFile))
 	{
